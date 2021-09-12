@@ -10,7 +10,9 @@ export const HomeHeader = () => (
         Filter by Region
       </option>
       {regions.map((region) => (
-        <option value={region.toLowerCase()}>{region}</option>
+        <option value={region.toLowerCase()} key={region.toLowerCase()}>
+          {region}
+        </option>
       ))}
     </RegionSelect>
   </Container>
