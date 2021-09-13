@@ -1,10 +1,4 @@
-export interface Country {
-  name: string;
-  capital: string;
-  region: string;
-  flag: string;
-  population: number;
-}
+import { Country } from "../types/country";
 
 export const fetchCountries = async () => {
   const response = await fetch("https://restcountries.eu/rest/v2/all");

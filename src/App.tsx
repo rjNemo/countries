@@ -1,11 +1,11 @@
 import { AppHeader } from "./components/header";
-import { Home } from "./containers/home";
+import Router from "./router";
 
 export default function App() {
   return (
     <>
       <AppHeader />
-      <Home />
+      <Router />
     </>
   );
 }

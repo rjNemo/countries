@@ -1,7 +1,8 @@
 import { useEffect, useState } from "react";
 import styled from "styled-components";
+import { Country } from "../types/country";
 import { FlagCard } from "./flagCard";
-import { Country, fetchCountries } from "./service";
+import { fetchCountries } from "./service";
 
 export const HomeFlags = () => {
   const [countries, setCountries] = useState<Country[]>([] as Country[]);

@@ -25,7 +25,6 @@ const Container = styled.section`
 `;
 
 const SearchInput = styled.input`
-  background-color: Transparent;
   border: none;
   color: inherit;
   background-color: hsl(209, 23%, 22%);
