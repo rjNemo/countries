@@ -1,23 +1,45 @@
 import styled from "styled-components";
 import { Country } from "./service";
 
-type Props = {
-  country: Country;
-};
+type Props = { country: Country };
 
 export const FlagCard = ({ country }: Props) => (
-  <article>
+  <Card>
     <FlagImg src={country?.flag} alt={country?.name} />
-    <div>
+    <Details>
       <h4>{country?.name}</h4>
-      <ul>
-        <li>Population: {country?.population}</li>
-        <li>Region: {country?.region}</li>
-        <li>Capital: {country?.capital}</li>
-      </ul>
-    </div>
-  </article>
+      <InfoList>
+        <Item>
+          <b>Population:</b> {country?.population}
+        </Item>
+        <Item>
+          <b>Region:</b> {country?.region}
+        </Item>
+        <Item>
+          <b>Capital:</b> {country?.capital}
+        </Item>
+      </InfoList>
+    </Details>
+  </Card>
 );
+
+const Card = styled.article`
+  background-color: hsl(209, 23%, 22%);
+  padding-bottom: 1rem;
+`;
+
+const Details = styled.div`
+  padding: 0 24px;
+`;
+
+const InfoList = styled.ul`
+  list-style: none;
+  padding: 0;
+`;
+
+const Item = styled.li`
+  padding-bottom: 4px;
+`;
 
 const FlagImg = styled.img`
   width: 100%;
