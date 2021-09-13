@@ -18,7 +18,7 @@ export const HomeHeader = () => (
   </Container>
 );
 
-const Container = styled.div`
+const Container = styled.section`
   display: flex;
   justify-content: space-between;
   padding: 24px;

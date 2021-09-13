@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import styled from "styled-components";
 import { FlagCard } from "./flagCard";
 import { Country, fetchCountries } from "./service";
 
@@ -10,11 +11,17 @@ export const HomeFlags = () => {
   }, []);
 
   return (
-    <div>
-      {/* grid 4 per line */}
+    <Grid>
       {countries.map((country, index) => (
         <FlagCard country={country} key={index} />
       ))}
-    </div>
+    </Grid>
   );
 };
+
+const Grid = styled.section`
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-gap: 24px;
+  padding: 0 24px;
+`;

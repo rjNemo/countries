@@ -1,3 +1,4 @@
+import styled from "styled-components";
 import { Country } from "./service";
 
 type Props = {
@@ -6,7 +7,7 @@ type Props = {
 
 export const FlagCard = ({ country }: Props) => (
   <article>
-    <img src={country?.flag} alt={country?.name} />
+    <FlagImg src={country?.flag} alt={country?.name} />
     <div>
       <h4>{country?.name}</h4>
       <ul>
@@ -17,3 +18,7 @@ export const FlagCard = ({ country }: Props) => (
     </div>
   </article>
 );
+
+const FlagImg = styled.img`
+  width: 100%;
+`;
